@@ -55,3 +55,37 @@ closeModalBtn.addEventListener('click', () => {
     void photoFrame.offsetWidth;
     photoFrame.classList.add('move-animation');
 });
+const btnSair = document.getElementById('exit-game-btn');
+
+if (btnSair) {
+    btnSair.addEventListener('click', function() {
+        console.log("Botão X clicado!");
+        
+        window.location.href = 'fotografia.html'; 
+    });
+} else {
+    console.error("Erro: Botão exit-game-btn não encontrado no HTML.");
+}
+
+
+let cliquesTentarNovamente = 0;
+const limiteCliques = 2;
+document.addEventListener('DOMContentLoaded', () => {
+    const btnTentarNovamente = document.getElementById('close-modal-btn');
+    const modal = document.getElementById('promo-modal');
+
+    if (btnTentarNovamente) {
+        btnTentarNovamente.addEventListener('click', () => {
+            cliquesTentarNovamente++;
+
+           
+            if (cliquesTentarNovamente >= limiteCliques) {
+                btnTentarNovamente.style.setProperty('display', 'none', 'important');
+               
+            }
+
+            modal.classList.add('hidden');
+        });
+    }
+});
+

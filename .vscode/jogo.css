@@ -80,7 +80,7 @@ p {
     top: 125px;
     left: -150px;
     background: #000;
-    border: 4px solid #dfba73; /* Moldura Dourada Nobre */
+    border: 4px solid #dfba73; 
     box-shadow: 0 12px 25px rgba(0,0,0,0.7);
     z-index: 10;
     display: flex;
@@ -187,3 +187,21 @@ p {
 }
 #close-modal-btn:hover { background: #dfba73; color: #121212; }
 .hidden { display: none !important; }
+
+#flash {
+    pointer-events: none; 
+}
+
+.close-x {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    z-index: 9999; 
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff; 
+    cursor: pointer;
+}
+
