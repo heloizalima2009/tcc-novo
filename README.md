@@ -1,4 +1,4 @@
-# tcc novo
+# Estúdio Lima
 Heloiza Lima/ Vitória do carmo
 
 Como o jogo funciona
